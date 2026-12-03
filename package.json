@@ -1,0 +1,55 @@
+{
+  "name": "dsh-endnote-cwyw",
+  "version": "0.1.1",
+  "description": "DeepSeek Harness plugin for EndNote: search your local library and insert live Cite While You Write citations into Word, with the bibliography formatted by EndNote.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.2.0-0 <0.3.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "endnote",
+    "citation",
+    "cwyw",
+    "word",
+    "literature",
+    "reference-manager"
+  ],
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.2.2-rc.2 <0.3.0-0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WentaoLi-Med/dsh-endnote-cwyw.git"
+  },
+  "homepage": "https://github.com/WentaoLi-Med/dsh-endnote-cwyw#readme",
+  "bugs": {
+    "url": "https://github.com/WentaoLi-Med/dsh-endnote-cwyw/issues"
+  },
+  "author": "WentaoLi-Med"
+}

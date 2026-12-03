@@ -1,0 +1,26 @@
+# dsh-endnote-cwyw bundle patch
+# 只注册 host 工具，没有浏览器端代码。
+- insert:
+    - id: dsh-endnote-cwyw
+      name: dsh-endnote-cwyw
+      config:
+        # auto = Windows 本机直连；也可强制 local / ssh
+        backend: auto
+        # EndNote 库的 .Data 目录；留空则自动在“文档”里查找 *.Data/sdb/sdb.eni
+        library:
+          dataPath: ""
+        # 快照与索引落点；留空 = $DSH_HOME/storages/dsh-endnote-cwyw
+        dataDir: ""
+        # 远程模式：DSH 跑在 Linux/服务器上，通过 SSH 连到装了 Word+EndNote 的 Windows
+        ssh:
+          host: ""
+          port: 22
+          user: ""
+          keyPath: ""
+          knownHosts: ""
+          extraArgs: []
+        word:
+          # EndNote CWYW 的 Word 模板（格式化宏 ENFormatBibliography 在这里面）
+          cwywTemplate: "C:\\Program Files\\Common Files\\ResearchSoft\\Cwyw\\21\\EndNote Cwyw.dotm"
+          # 插入引文后是否自动格式化（由 EndNote 渲染编号与文末文献表）
+          autoFormat: true
