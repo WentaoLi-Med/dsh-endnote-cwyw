@@ -1,6 +1,6 @@
 {
   "name": "dsh-endnote-cwyw",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "DeepSeek Harness plugin for EndNote: search your local library and insert live Cite While You Write citations into Word, with the bibliography formatted by EndNote.",
   "type": "module",
   "main": "lib/index.js",
@@ -12,6 +12,7 @@
     "lib",
     "icon.svg",
     "cordis.patch.yml",
+    "docs",
     "README.md",
     "README.en.md",
     "LICENSE"

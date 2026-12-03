@@ -67,6 +67,10 @@ dsh plugin --profile <你的 profile> add dsh-endnote-cwyw
 
 模型会依次调用 `endnote_refresh` → `endnote_search` → `endnote_cite`。插入完成后，Word 里按当前输出样式出现编号或作者年（例如数字样式的 `[1]`），文末自动生成对应文献表。
 
+## 使用须知
+
+踩过的坑都记在 [docs/使用须知.md](https://github.com/WentaoLi-Med/dsh-endnote-cwyw/blob/main/docs/使用须知.md)：EndNote 同时开着多个库、Word 先于 EndNote 启动、Word 被脚本拉起导致格式化宏空转、`{Author, Year #N}` 不转编号、重复格式化等，症状 → 原因 → 做法一条条对应。
+
 ## 已知限制
 
 - 先启动 EndNote、打开目标库，再启动 Word（CWYW 的连接在 Word 启动时建立）。

@@ -64,6 +64,10 @@ or add the package from the DSH **Plugins** page, then restart the profile.
 
 The agent calls `endnote_refresh` → `endnote_search` → `endnote_cite`. Word then shows the citation in your current output style (for example `[1]` for numeric styles) plus a generated bibliography entry.
 
+## Usage notes
+
+Every pitfall we hit is written up in [docs/使用须知.md](https://github.com/WentaoLi-Med/dsh-endnote-cwyw/blob/main/docs/使用须知.md) (Chinese): multiple EndNote libraries open, Word started before EndNote, Word launched by automation (formatting macro becomes a no-op), `{Author, Year #N}` left unconverted, repeated formatting, and more - symptom → cause → fix.
+
 ## Limitations
 
 - Start EndNote with the target library open before starting Word; CWYW's connection is established when Word starts.
